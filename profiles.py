@@ -38,5 +38,13 @@ def profile_menu():
         print('Profile not found.')
         return None
 
-if __name__ == '__main__':
+def run_profile_menu():
+    profile = profile_menu()
+    if profile:
+        return profile["display_name"]
+    return None
+
+
+if __name__ == "__main__":
     profile_menu()
+
