@@ -86,6 +86,9 @@ def bmi_assessment():
 
     return results
 
-
+# Connect BMI assessment to the main menu
+def run_bmi_menu():
+    return bmi_assessment()
+    
 if __name__ == "__main__":
     print(bmi_assessment())
