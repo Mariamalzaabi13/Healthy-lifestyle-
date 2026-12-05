@@ -76,5 +76,5 @@ def reminder_menu(username):
             print("\nStopped.")
 
 
-if _name_ == "_main_":
+if ــnameــ == "__mainــ":
     reminder_menu(input("Username: "))
