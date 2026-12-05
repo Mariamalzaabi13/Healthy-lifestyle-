@@ -76,5 +76,11 @@ def reminder_menu(username):
             print("\nStopped.")
 
 
-if ــnameــ == "__mainــ":
+def run_reminder_menu(water_ml, goal_ml):
+    print(f"Water recorded: {water_ml}/{goal_ml} ml")
+    reminder_menu(input("Username: "))
+    return water_ml
+
+
+if __name__ == "__main__":
     reminder_menu(input("Username: "))
