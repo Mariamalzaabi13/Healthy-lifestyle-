@@ -106,8 +106,8 @@ def run_calorie_menu():
                 if not label:
                     label = "Sample Entry"
 
-                sex = input("Enter gender for BMR formula (M/F): ").strip().lower()
-                if sex not in ("m", "f"):
+                gender = input("Enter gender for BMR formula (M/F): ").strip().lower()
+                if gender not in ("m", "f"):
                     print("Please enter M or F.")
                     continue
 
