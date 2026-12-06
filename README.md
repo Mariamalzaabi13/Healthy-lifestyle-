@@ -7,7 +7,7 @@ How to run it: Using google colab to run the (.py) files all in one folder.
 Course concepts: 
 Lists and dictionaries: we used in  reminders.py reminder_menu() , calories.py inside load_calorie_records() and save_calorie_record() to organize saved calorie entries.
 
-For and while loops: Used in calories.py inside run_calorie_menu() while loop for the menu and display_saved_records() for loop to print records.
+For and while loops: Used in calories.py inside run_calorie_menu() while loop for the menu and display_saved_records() for loop to print records. 
 
 If / else/ and elif: Used in main.py in calories.py inside calculate_daily_calories().
 
