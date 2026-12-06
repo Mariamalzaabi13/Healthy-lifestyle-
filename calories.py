@@ -13,7 +13,7 @@ ACTIVITY_FACTORS = {
 def calculate_bmr(gender, weight_kg, height_cm, age_years):
     """Calculate BMR."""
     base = (10 * weight_kg) + (6.25 * height_cm) - (5 * age_years)
-    if sex.strip().lower() == "m":
+    if gender.strip().lower() == "m":
         return round(base + 5, 1)
     return round(base - 161, 1)
 
