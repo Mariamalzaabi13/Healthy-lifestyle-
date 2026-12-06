@@ -1,4 +1,4 @@
-Project: Healthy Lifestyle app
+Project: Healthy Lifestyle App
 
 What the app does and how it works: Our app is designed to help people manage their lifestyle and live a healthier life without worrying about health issues. A main menu that connects 5 sections when running the program: Creating a profile (profiles.py), checking the bmi and answering health questions (bmi.py), receiving diet suggestions (diet.py), calculating calories (calories.py), and managing medicine and water intake reminders (reminders.py). 
 
