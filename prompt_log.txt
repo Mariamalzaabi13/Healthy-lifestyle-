@@ -2,3 +2,8 @@ Team Member: Fatima Omar
 File: reminders.py
 What I asked AI: I asked the AI to check my code for errors and fix the issue it found.
 What happened: The AI added the missing characters. After the fix, the program asks for a username and opens the reminder menu when I run it.
+
+Team Member: Wadema Alameri
+File: bmi.py
+What I asked AI: I asked AI to create a simple Python code that calculates BMI, classifies the result, and asks users health questions using the Python concepts we studied in class.
+What happened: AI generated the BMI assessment and health questionnaire code. I added clear answer options to the questionnaire and tested the code in Thonny using valid and invalid inputs to make sure it worked correctly.
