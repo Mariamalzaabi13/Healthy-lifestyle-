@@ -1,1 +1,4 @@
-
+Team Member: Fatima Omar 
+File: reminders.py
+What I asked AI: I asked the AI to check my code for errors and fix the issue it found.
+What happened: The AI added the missing characters. After the fix, the program asks for a username and opens the reminder menu when I run it.
