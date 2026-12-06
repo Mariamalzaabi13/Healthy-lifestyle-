@@ -16,5 +16,10 @@ What happened: I kept those lines so I could still run profiles.py on its own, a
 
 Team Member: Sara Salem Aljaberi
 File: diet.py
-What I asked AI: I asked ChatGPT to create simple Python code that gives general food suggestions based on BMI and questionnaire answers using the Python concepts we studied in class.
+What I asked AI: I asked AI to create simple Python code that gives general food suggestions based on BMI and questionnaire answers using the Python concepts we studied in class.
 What happened: AI generated a standalone program with vegetarian and non-vegetarian food suggestions and a check for special dietary needs. I tested it in Thonny using 60 kg, 160 cm, vegetarian “yes,” and special dietary needs “no,” and it displayed BMI 23.44, Healthy weight, and vegetarian food suggestions.
+
+Team Member: Mariam Saleh
+File: calories.py
+What I asked AI: I asked the AI to generate a calorie calculator based on the bmi code for a python console app.
+What happened: It created a calorie calculator code, then I tested the code using thonny to make sure it works and doesn’t have any errors.
