@@ -12,3 +12,9 @@ Team Member: Taif Marwan Alblooshi
 File: profiles.py
 What I asked AI: I asked if I needed to remove the last two lines of profiles.py to connect my feature to the team’s main menu.
 What happened: I kept those lines so I could still run profiles.py on its own, and I added run_profile_menu() so the main menu could get the user’s display name. I tested profiles.py in Thonny by reopening DEMO01, and it displayed “Welcome back, Noor!”
+
+
+Team Member: Sara Salem Aljaberi
+File: diet.py
+What I asked AI: I asked ChatGPT to create simple Python code that gives general food suggestions based on BMI and questionnaire answers using the Python concepts we studied in class.
+What happened: AI generated a standalone program with vegetarian and non-vegetarian food suggestions and a check for special dietary needs. I tested it in Thonny using 60 kg, 160 cm, vegetarian “yes,” and special dietary needs “no,” and it displayed BMI 23.44, Healthy weight, and vegetarian food suggestions.
